@@ -1,7 +1,7 @@
-8a4af1f9a93e56a64c5ab63eacbad0d5 *DESCRIPTION
+a34dc8ba7fc6a821aaaeedf72f5c4d25 *DESCRIPTION
 30c344b78b0d097f76e3117cd8a83013 *LICENSE
 04a9a38190ec35c369570032e73f859a *NAMESPACE
-ef2cf2f62cff081f5547fddf1e7e0507 *NEWS.md
+fa8daaf8ec00f83c3886c343335883a9 *NEWS.md
 16f6ac16ae62c26908c0f15c3a670d6b *R/agregados.R
 5f07f436143a94d6210eee10b3a63d1f *R/chunking.R
 16ea4eaf44ec769a4fffa3d7b639c307 *R/ibger-package.R
@@ -11,11 +11,11 @@ fcbbddd28cf2fc5bd1ee851306f3c02e *R/localidades.R
 52359851bc7b45bb16ac94d739fb9bcf *R/shiny.R
 40357e9b81edb4ab1a15d421f174fb78 *R/sidra_url.R
 8dde727bc25daa359f427807fd134394 *R/subjects.R
-99b0505a92c6c13aada500cbad7d6f74 *R/surveys.R
-065d48f69e81c53cdd1f94658d70a8ea *R/utils.R
+65a73f61fe5966e0b98c36cbd729ebc6 *R/surveys.R
+c514bc04b503dd98cd65bc9905eaf4a7 *R/utils.R
 c9873daa20b94addbb79bc131d232e35 *R/validacao.R
 3df1678868c126067852d22cdcab1a78 *R/variaveis.R
-f299529dafc77c5ec6ac9d099a76a309 *README.md
+a29ab2dbdc2c8098b5e9e1d0a899e992 *README.md
 f39f2aca1fe43c4328f83fa19cd3a820 *build/vignette.rds
 581800bca2f3e534d3a40b5bb84ac26f *inst/doc/api-concepts.Rmd
 fb0dae0dadbede412dbc6b2522c1a227 *inst/doc/api-concepts.html
@@ -61,7 +61,7 @@ ab8893cd98324e7c241dbf205dc7639c *tests/testthat/test-chunking.R
 6ec15b37ed966e2b2eb0a9bd4fe08d88 *tests/testthat/test-parse-variables.R
 6af3610b1a3e60756ec9b8a34216b8cb *tests/testthat/test-sidra-url.R
 b69e9d8f2d53b25c6db17dcc83e045df *tests/testthat/test-subjects.R
-3088b6398aa6efab876356641ba894a9 *tests/testthat/test-utils.R
+cf854cf14b0b7fb6e70e63ffc1abb809 *tests/testthat/test-utils.R
 9b631138dda6ec4cc30f0bd63e179b75 *tests/testthat/test-validacao.R
 581800bca2f3e534d3a40b5bb84ac26f *vignettes/api-concepts.Rmd
 4578baf04fb0ce95c4117a2a0c75958d *vignettes/getting-started.Rmd
